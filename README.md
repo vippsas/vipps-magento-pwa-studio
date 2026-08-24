@@ -1,10 +1,10 @@
 <!-- START_METADATA
 ---
-title: Vipps MobilePay Payment node js module for Magento 2 PWA Studio
+title:  Payment node js module for Magento 2 PWA Studio
 sidebar_label: Payment node js module for PWA Studio
 sidebar_position: 1
 hide_table_of_contents: true
-description: Provide Vipps or MobilePay payment options for your Adobe PWA.
+description: Vipps PWA for Adobe Commerce
 pagination_next: null
 pagination_prev: null
 section: Plugins
@@ -14,8 +14,6 @@ END_METADATA -->
 # Payment node js module for Adobe Commerce PWA Studio
 
 ![Support and development by bluemint ](./docs/images/bluemint.svg)
-
-![Vipps icon](./docs/images/vipps.png) *Only available for Vipps.*
 
 *This plugin is built and maintained by [bluemint](https://www.bluemint.no/) and is hosted on [GitHub](https://github.com/vippsas/vipps-magento-pwa-studio).
 For support, email us at [vipps@bluemint.dev](mailto:vipps@bluemint.dev).*
@@ -33,6 +31,10 @@ This module supports adding Vipps single payment option.
 * Adobe Commerce >= 2.4.*
 * PWA Studio latest >= 13.*.
 * [Vipps/MobilePay Payment Module for Adobe Commerce](https://developer.vippsmobilepay.com/docs/plugins-ext/magento/) >= 2.4.*
+
+## Availability
+
+This plugin is available in the Norwegian market.
 
 ## Installation
 
