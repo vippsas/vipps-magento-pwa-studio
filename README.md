@@ -1,10 +1,10 @@
 <!-- START_METADATA
 ---
-title: Vipps MobilePay Payment node js module for Magento 2 PWA Studio
+title: Payment node js module for Adobe Commerce PWA Studio
 sidebar_label: Payment node js module for PWA Studio
 sidebar_position: 1
 hide_table_of_contents: true
-description: Provide Vipps or MobilePay payment options for your Adobe PWA.
+description: Provide the Vipps payment option for your Adobe PWA.
 pagination_next: null
 pagination_prev: null
 section: Plugins
