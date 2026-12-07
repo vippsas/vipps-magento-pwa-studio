@@ -4,7 +4,7 @@ title: Payment node js module for Adobe Commerce PWA Studio
 sidebar_label: Payment node js module for PWA Studio
 sidebar_position: 1
 hide_table_of_contents: true
-description: Provide the Vipps payment option for your Adobe PWA.
+description: Provide app payments for your Adobe PWA in Norway and Sweden.
 pagination_next: null
 pagination_prev: null
 section: Plugins
@@ -15,7 +15,7 @@ END_METADATA -->
 
 ![Support and development by bluemint ](./docs/images/bluemint.svg)
 
-![Vipps icon](./docs/images/vipps.png) *Only available for Vipps.*
+*Only available in Norway and Sweden.*
 
 *This plugin is built and maintained by [bluemint](https://www.bluemint.no/) and is hosted on [GitHub](https://github.com/vippsas/vipps-magento-pwa-studio).
 For support, email us at [vipps@bluemint.dev](mailto:vipps@bluemint.dev).*
